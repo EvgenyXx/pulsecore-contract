@@ -1,4 +1,4 @@
 package ru.pulsecore.contract;
 
-public class TestContractDto {
+public record TestContractDto(String message) {
 }
